@@ -1,0 +1,272 @@
+[
+  {
+    "round": 1,
+    "global_loss": 34.42680612946773,
+    "global_accuracy": 0.05359523013369227,
+    "client_id": 0,
+    "client_loss": 37.173808676788916,
+    "client_accuracy": -0.02192081697921111,
+    "leakage_score": 0.6396732742473592
+  },
+  {
+    "round": 1,
+    "global_loss": 34.42680612946773,
+    "global_accuracy": 0.05359523013369227,
+    "client_id": 1,
+    "client_loss": 31.59851688192448,
+    "client_accuracy": -0.009097550394636666,
+    "leakage_score": 0.6385160100038789
+  },
+  {
+    "round": 1,
+    "global_loss": 34.42680612946773,
+    "global_accuracy": 0.05359523013369227,
+    "client_id": 2,
+    "client_loss": 48.0735853142272,
+    "client_accuracy": 0.002410409089584231,
+    "leakage_score": 0.6444143467796382
+  },
+  {
+    "round": 2,
+    "global_loss": 32.19435201274751,
+    "global_accuracy": 0.11496616348795508,
+    "client_id": 0,
+    "client_loss": 34.42680612946773,
+    "client_accuracy": 0.05359523013369227,
+    "leakage_score": 0.6655404990791289
+  },
+  {
+    "round": 2,
+    "global_loss": 32.19435201274751,
+    "global_accuracy": 0.11496616348795508,
+    "client_id": 1,
+    "client_loss": 29.32314461259942,
+    "client_accuracy": 0.06356638480813348,
+    "leakage_score": 0.6753192308023224
+  },
+  {
+    "round": 2,
+    "global_loss": 32.19435201274751,
+    "global_accuracy": 0.11496616348795508,
+    "client_id": 2,
+    "client_loss": 44.562645458987724,
+    "client_accuracy": 0.07526698991262681,
+    "leakage_score": 0.6671766957210532
+  },
+  {
+    "round": 3,
+    "global_loss": 30.00872678885253,
+    "global_accuracy": 0.1750497544332038,
+    "client_id": 0,
+    "client_loss": 32.19435201274751,
+    "client_accuracy": 0.11496616348795508,
+    "leakage_score": 0.6734531448832789
+  },
+  {
+    "round": 3,
+    "global_loss": 30.00872678885253,
+    "global_accuracy": 0.1750497544332038,
+    "client_id": 1,
+    "client_loss": 27.43568111677468,
+    "client_accuracy": 0.12384246666391086,
+    "leakage_score": 0.6798120558713683
+  },
+  {
+    "round": 3,
+    "global_loss": 30.00872678885253,
+    "global_accuracy": 0.1750497544332038,
+    "client_id": 2,
+    "client_loss": 41.800908977365026,
+    "client_accuracy": 0.13257662365215583,
+    "leakage_score": 0.6817928872605233
+  },
+  {
+    "round": 4,
+    "global_loss": 27.65998095079989,
+    "global_accuracy": 0.23961758730091764,
+    "client_id": 0,
+    "client_loss": 30.00872678885253,
+    "client_accuracy": 0.1750497544332038,
+    "leakage_score": 0.6764674030594373
+  },
+  {
+    "round": 4,
+    "global_loss": 27.65998095079989,
+    "global_accuracy": 0.23961758730091764,
+    "client_id": 1,
+    "client_loss": 25.64150018213902,
+    "client_accuracy": 0.18113957313479334,
+    "leakage_score": 0.6844657125600792
+  },
+  {
+    "round": 4,
+    "global_loss": 27.65998095079989,
+    "global_accuracy": 0.23961758730091764,
+    "client_id": 2,
+    "client_loss": 38.97867111847963,
+    "client_accuracy": 0.19114173987335326,
+    "leakage_score": 0.6853994618958916
+  },
+  {
+    "round": 5,
+    "global_loss": 25.663043872520802,
+    "global_accuracy": 0.2945140760689693,
+    "client_id": 0,
+    "client_loss": 27.65998095079989,
+    "client_accuracy": 0.23961758730091764,
+    "leakage_score": 0.6909707807268436
+  },
+  {
+    "round": 5,
+    "global_loss": 25.663043872520802,
+    "global_accuracy": 0.2945140760689693,
+    "client_id": 1,
+    "client_loss": 23.59237773483375,
+    "client_accuracy": 0.2465782280489185,
+    "leakage_score": 0.6892535074151152
+  },
+  {
+    "round": 5,
+    "global_loss": 25.663043872520802,
+    "global_accuracy": 0.2945140760689693,
+    "client_id": 2,
+    "client_loss": 36.05652798059106,
+    "client_accuracy": 0.251780020926321,
+    "leakage_score": 0.6832207363605349
+  },
+  {
+    "round": 6,
+    "global_loss": 23.823980637053943,
+    "global_accuracy": 0.345070558467777,
+    "client_id": 0,
+    "client_loss": 25.663043872520802,
+    "client_accuracy": 0.2945140760689693,
+    "leakage_score": 0.6944709983303821
+  },
+  {
+    "round": 6,
+    "global_loss": 23.823980637053943,
+    "global_accuracy": 0.345070558467777,
+    "client_id": 1,
+    "client_loss": 21.903368153037587,
+    "client_accuracy": 0.30051669098223877,
+    "leakage_score": 0.6853211093993455
+  },
+  {
+    "round": 6,
+    "global_loss": 23.823980637053943,
+    "global_accuracy": 0.345070558467777,
+    "client_id": 2,
+    "client_loss": 33.462451106994926,
+    "client_accuracy": 0.3056104991443682,
+    "leakage_score": 0.6865441840011879
+  },
+  {
+    "round": 7,
+    "global_loss": 22.170637168205644,
+    "global_accuracy": 0.3905215404514354,
+    "client_id": 0,
+    "client_loss": 23.823980637053943,
+    "client_accuracy": 0.345070558467777,
+    "leakage_score": 0.6984744263050828
+  },
+  {
+    "round": 7,
+    "global_loss": 22.170637168205644,
+    "global_accuracy": 0.3905215404514354,
+    "client_id": 1,
+    "client_loss": 20.346305159947935,
+    "client_accuracy": 0.35024144414100833,
+    "leakage_score": 0.6976379166816014
+  },
+  {
+    "round": 7,
+    "global_loss": 22.170637168205644,
+    "global_accuracy": 0.3905215404514354,
+    "client_id": 2,
+    "client_loss": 31.149435646278004,
+    "client_accuracy": 0.35360858649615945,
+    "leakage_score": 0.6905585103396009
+  },
+  {
+    "round": 8,
+    "global_loss": 20.477067262478077,
+    "global_accuracy": 0.43707836105381714,
+    "client_id": 0,
+    "client_loss": 22.170637168205644,
+    "client_accuracy": 0.3905215404514354,
+    "leakage_score": 0.7185113286888013
+  },
+  {
+    "round": 8,
+    "global_loss": 20.477067262478077,
+    "global_accuracy": 0.43707836105381714,
+    "client_id": 1,
+    "client_loss": 18.99656780370247,
+    "client_accuracy": 0.39334526021417837,
+    "leakage_score": 0.6938488361890534
+  },
+  {
+    "round": 8,
+    "global_loss": 20.477067262478077,
+    "global_accuracy": 0.43707836105381714,
+    "client_id": 2,
+    "client_loss": 29.045235206157344,
+    "client_accuracy": 0.3972734898424104,
+    "leakage_score": 0.6939264370615175
+  },
+  {
+    "round": 9,
+    "global_loss": 18.807121786760128,
+    "global_accuracy": 0.48298573793021404,
+    "client_id": 0,
+    "client_loss": 20.477067262478077,
+    "client_accuracy": 0.43707836105381714,
+    "leakage_score": 0.7052604748193706
+  },
+  {
+    "round": 9,
+    "global_loss": 18.807121786760128,
+    "global_accuracy": 0.48298573793021404,
+    "client_id": 1,
+    "client_loss": 17.568970103102867,
+    "client_accuracy": 0.4389355437077731,
+    "leakage_score": 0.7054458188363821
+  },
+  {
+    "round": 9,
+    "global_loss": 18.807121786760128,
+    "global_accuracy": 0.48298573793021404,
+    "client_id": 2,
+    "client_loss": 26.88262650399679,
+    "client_accuracy": 0.4421504407997001,
+    "leakage_score": 0.7267965336390872
+  },
+  {
+    "round": 10,
+    "global_loss": 17.476807902107073,
+    "global_accuracy": 0.5195565252730855,
+    "client_id": 0,
+    "client_loss": 18.807121786760128,
+    "client_accuracy": 0.48298573793021404,
+    "leakage_score": 0.7011376536760366
+  },
+  {
+    "round": 10,
+    "global_loss": 17.476807902107073,
+    "global_accuracy": 0.5195565252730855,
+    "client_id": 1,
+    "client_loss": 16.227784619014102,
+    "client_accuracy": 0.4817662560375978,
+    "leakage_score": 0.7001986849985403
+  },
+  {
+    "round": 10,
+    "global_loss": 17.476807902107073,
+    "global_accuracy": 0.5195565252730855,
+    "client_id": 2,
+    "client_loss": 24.719282447116626,
+    "client_accuracy": 0.48704265132644176,
+    "leakage_score": 0.7095046761154445
+  }
+]

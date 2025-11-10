@@ -1,0 +1,154 @@
+2025-11-11 00:43:10,911 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,911 - __main__ - INFO - Federated Learning Simulation Starting
+2025-11-11 00:43:10,911 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,911 - __main__ - INFO - Configuration: {'algorithm': 'linreg', 'framework': 'sklearn', 'num_clients': 3, 'local_epochs': 1, 'batch_size': 32, 'use_dp': False, 'dp_sigma': 1.0, 'secure_agg': 'none', 'malicious_mode': 'none', 'attack_mode': 'blocked', 'safe_mode': True, 'seed': 42, 'output_dir': './out_linreg', 'num_rounds': 10, 'learning_rate': 0.01, 'config': 'config.yml'}
+2025-11-11 00:43:10,912 - __main__ - INFO - Preparing data...
+2025-11-11 00:43:10,914 - __main__ - INFO - Creating model...
+2025-11-11 00:43:10,914 - models.linreg_model - INFO - LinearRegressionModel initialized with 10 features
+2025-11-11 00:43:10,914 - __main__ - INFO - Initializing server...
+2025-11-11 00:43:10,915 - server.server - INFO - FederatedServer initialized with fedavg, secure_agg=none
+2025-11-11 00:43:10,915 - __main__ - INFO - Initializing clients...
+2025-11-11 00:43:10,915 - clients.client - INFO - Client 0 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:43:10,915 - clients.client - INFO - Client 1 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:43:10,915 - clients.client - INFO - Client 2 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:43:10,915 - attack_simulator.simulator - INFO - AttackSimulator initialized: safe_mode=True, attack_mode=blocked
+2025-11-11 00:43:10,915 - __main__ - INFO - Starting federated training...
+2025-11-11 00:43:10,916 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,916 - __main__ - INFO - Round 1/10
+2025-11-11 00:43:10,916 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,916 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,916 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,917 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,917 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,917 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,917 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,918 - server.server - INFO - Model evaluation: loss=34.4268, accuracy=0.0536
+2025-11-11 00:43:10,918 - server.server - INFO - Round 1 metrics logged
+2025-11-11 00:43:10,918 - __main__ - INFO - Round 1 completed: global_loss=34.4268, global_accuracy=0.0536
+2025-11-11 00:43:10,918 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,918 - __main__ - INFO - Round 2/10
+2025-11-11 00:43:10,918 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,918 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,919 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,919 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,919 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,919 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,920 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,920 - server.server - INFO - Model evaluation: loss=32.1944, accuracy=0.1150
+2025-11-11 00:43:10,920 - server.server - INFO - Round 2 metrics logged
+2025-11-11 00:43:10,920 - __main__ - INFO - Round 2 completed: global_loss=32.1944, global_accuracy=0.1150
+2025-11-11 00:43:10,920 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,920 - __main__ - INFO - Round 3/10
+2025-11-11 00:43:10,921 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,921 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,921 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,921 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,921 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,923 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,923 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,923 - server.server - INFO - Model evaluation: loss=30.0087, accuracy=0.1750
+2025-11-11 00:43:10,923 - server.server - INFO - Round 3 metrics logged
+2025-11-11 00:43:10,923 - __main__ - INFO - Round 3 completed: global_loss=30.0087, global_accuracy=0.1750
+2025-11-11 00:43:10,923 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,923 - __main__ - INFO - Round 4/10
+2025-11-11 00:43:10,924 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,924 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,924 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,924 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,924 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,925 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,925 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,925 - server.server - INFO - Model evaluation: loss=27.6600, accuracy=0.2396
+2025-11-11 00:43:10,925 - server.server - INFO - Round 4 metrics logged
+2025-11-11 00:43:10,925 - __main__ - INFO - Round 4 completed: global_loss=27.6600, global_accuracy=0.2396
+2025-11-11 00:43:10,925 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,925 - __main__ - INFO - Round 5/10
+2025-11-11 00:43:10,926 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,926 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,926 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,926 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,926 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,927 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,927 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,927 - server.server - INFO - Model evaluation: loss=25.6630, accuracy=0.2945
+2025-11-11 00:43:10,927 - server.server - INFO - Round 5 metrics logged
+2025-11-11 00:43:10,927 - __main__ - INFO - Round 5 completed: global_loss=25.6630, global_accuracy=0.2945
+2025-11-11 00:43:10,927 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,927 - __main__ - INFO - Round 6/10
+2025-11-11 00:43:10,928 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,928 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,928 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,928 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,929 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,929 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,929 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,929 - server.server - INFO - Model evaluation: loss=23.8240, accuracy=0.3451
+2025-11-11 00:43:10,929 - server.server - INFO - Round 6 metrics logged
+2025-11-11 00:43:10,930 - __main__ - INFO - Round 6 completed: global_loss=23.8240, global_accuracy=0.3451
+2025-11-11 00:43:10,930 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,930 - __main__ - INFO - Round 7/10
+2025-11-11 00:43:10,930 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,930 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,930 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,930 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,931 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,931 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,931 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,931 - server.server - INFO - Model evaluation: loss=22.1706, accuracy=0.3905
+2025-11-11 00:43:10,932 - server.server - INFO - Round 7 metrics logged
+2025-11-11 00:43:10,932 - __main__ - INFO - Round 7 completed: global_loss=22.1706, global_accuracy=0.3905
+2025-11-11 00:43:10,932 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,932 - __main__ - INFO - Round 8/10
+2025-11-11 00:43:10,932 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,932 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,933 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,933 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,933 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,933 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,934 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,934 - server.server - INFO - Model evaluation: loss=20.4771, accuracy=0.4371
+2025-11-11 00:43:10,934 - server.server - INFO - Round 8 metrics logged
+2025-11-11 00:43:10,934 - __main__ - INFO - Round 8 completed: global_loss=20.4771, global_accuracy=0.4371
+2025-11-11 00:43:10,934 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,934 - __main__ - INFO - Round 9/10
+2025-11-11 00:43:10,935 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,935 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,935 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,936 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,936 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,936 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,937 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,937 - server.server - INFO - Model evaluation: loss=18.8071, accuracy=0.4830
+2025-11-11 00:43:10,937 - server.server - INFO - Round 9 metrics logged
+2025-11-11 00:43:10,937 - __main__ - INFO - Round 9 completed: global_loss=18.8071, global_accuracy=0.4830
+2025-11-11 00:43:10,937 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:43:10,937 - __main__ - INFO - Round 10/10
+2025-11-11 00:43:10,937 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:10,938 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:43:10,938 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:43:10,938 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:43:10,939 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:43:10,939 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:43:10,939 - server.server - INFO - Global model updated
+2025-11-11 00:43:10,940 - server.server - INFO - Model evaluation: loss=17.4768, accuracy=0.5196
+2025-11-11 00:43:10,940 - server.server - INFO - Round 10 metrics logged
+2025-11-11 00:43:10,940 - __main__ - INFO - Round 10 completed: global_loss=17.4768, global_accuracy=0.5196
+2025-11-11 00:43:10,940 - __main__ - INFO - 
+Finalizing training...
+2025-11-11 00:43:12,674 - server.server - INFO - Metrics saved to ./out_linreg
+2025-11-11 00:43:12,675 - server.server - INFO - Model saved to ./out_linreg\model_final.pkl
+2025-11-11 00:43:12,675 - server.server - INFO - Training finalized
+2025-11-11 00:43:12,676 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:12,676 - __main__ - INFO - Federated Learning Simulation Completed
+2025-11-11 00:43:12,676 - __main__ - INFO - ================================================================================
+2025-11-11 00:43:12,676 - __main__ - INFO - Results saved to: ./out_linreg

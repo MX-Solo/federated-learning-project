@@ -1,0 +1,185 @@
+2025-11-11 00:45:59,309 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,309 - __main__ - INFO - Federated Learning Simulation Starting
+2025-11-11 00:45:59,309 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,309 - __main__ - INFO - Configuration: {'algorithm': 'linreg', 'framework': 'sklearn', 'num_clients': 3, 'local_epochs': 1, 'batch_size': 32, 'use_dp': False, 'dp_sigma': 1.0, 'secure_agg': 'none', 'malicious_mode': 'none', 'attack_mode': 'simulate', 'safe_mode': True, 'seed': 42, 'output_dir': './out_with_attack', 'num_rounds': 10, 'learning_rate': 0.01, 'config': 'config.yml'}
+2025-11-11 00:45:59,309 - __main__ - INFO - Preparing data...
+2025-11-11 00:45:59,311 - __main__ - INFO - Creating model...
+2025-11-11 00:45:59,311 - models.linreg_model - INFO - LinearRegressionModel initialized with 10 features
+2025-11-11 00:45:59,311 - __main__ - INFO - Initializing server...
+2025-11-11 00:45:59,311 - server.server - INFO - FederatedServer initialized with fedavg, secure_agg=none
+2025-11-11 00:45:59,312 - __main__ - INFO - Initializing clients...
+2025-11-11 00:45:59,312 - clients.client - INFO - Client 0 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:45:59,312 - clients.client - INFO - Client 1 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:45:59,312 - clients.client - INFO - Client 2 initialized: 100 samples, DP=False, malicious=False
+2025-11-11 00:45:59,312 - attack_simulator.simulator - INFO - AttackSimulator initialized: safe_mode=True, attack_mode=simulate
+2025-11-11 00:45:59,312 - attack_simulator.simulator - WARNING - Attack simulation enabled. This performs ONLY statistical analysis. No actual data reconstruction is performed.
+2025-11-11 00:45:59,312 - __main__ - INFO - Starting federated training...
+2025-11-11 00:45:59,313 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,313 - __main__ - INFO - Round 1/10
+2025-11-11 00:45:59,313 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,313 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,313 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,314 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,314 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,322 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6397
+2025-11-11 00:45:59,322 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6385
+2025-11-11 00:45:59,323 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6444
+2025-11-11 00:45:59,323 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,323 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,324 - server.server - INFO - Model evaluation: loss=34.4268, accuracy=0.0536
+2025-11-11 00:45:59,324 - server.server - INFO - Round 1 metrics logged
+2025-11-11 00:45:59,324 - __main__ - INFO - Round 1 completed: global_loss=34.4268, global_accuracy=0.0536
+2025-11-11 00:45:59,324 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,324 - __main__ - INFO - Round 2/10
+2025-11-11 00:45:59,324 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,324 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,324 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,325 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,325 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,326 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6655
+2025-11-11 00:45:59,327 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6753
+2025-11-11 00:45:59,328 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6672
+2025-11-11 00:45:59,329 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,329 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,329 - server.server - INFO - Model evaluation: loss=32.1944, accuracy=0.1150
+2025-11-11 00:45:59,329 - server.server - INFO - Round 2 metrics logged
+2025-11-11 00:45:59,329 - __main__ - INFO - Round 2 completed: global_loss=32.1944, global_accuracy=0.1150
+2025-11-11 00:45:59,330 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,330 - __main__ - INFO - Round 3/10
+2025-11-11 00:45:59,330 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,330 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,330 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,331 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,331 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,332 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6735
+2025-11-11 00:45:59,333 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6798
+2025-11-11 00:45:59,334 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6818
+2025-11-11 00:45:59,334 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,334 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,335 - server.server - INFO - Model evaluation: loss=30.0087, accuracy=0.1750
+2025-11-11 00:45:59,335 - server.server - INFO - Round 3 metrics logged
+2025-11-11 00:45:59,335 - __main__ - INFO - Round 3 completed: global_loss=30.0087, global_accuracy=0.1750
+2025-11-11 00:45:59,335 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,335 - __main__ - INFO - Round 4/10
+2025-11-11 00:45:59,336 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,336 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,336 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,336 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,337 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,337 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6765
+2025-11-11 00:45:59,338 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6845
+2025-11-11 00:45:59,339 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6854
+2025-11-11 00:45:59,339 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,339 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,339 - server.server - INFO - Model evaluation: loss=27.6600, accuracy=0.2396
+2025-11-11 00:45:59,339 - server.server - INFO - Round 4 metrics logged
+2025-11-11 00:45:59,339 - __main__ - INFO - Round 4 completed: global_loss=27.6600, global_accuracy=0.2396
+2025-11-11 00:45:59,339 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,339 - __main__ - INFO - Round 5/10
+2025-11-11 00:45:59,339 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,341 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,341 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,341 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,342 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,343 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6910
+2025-11-11 00:45:59,343 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6893
+2025-11-11 00:45:59,344 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6832
+2025-11-11 00:45:59,345 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,345 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,346 - server.server - INFO - Model evaluation: loss=25.6630, accuracy=0.2945
+2025-11-11 00:45:59,347 - server.server - INFO - Round 5 metrics logged
+2025-11-11 00:45:59,347 - __main__ - INFO - Round 5 completed: global_loss=25.6630, global_accuracy=0.2945
+2025-11-11 00:45:59,347 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,347 - __main__ - INFO - Round 6/10
+2025-11-11 00:45:59,347 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,347 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,348 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,348 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,348 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,349 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6945
+2025-11-11 00:45:59,350 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6853
+2025-11-11 00:45:59,350 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6865
+2025-11-11 00:45:59,351 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,351 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,351 - server.server - INFO - Model evaluation: loss=23.8240, accuracy=0.3451
+2025-11-11 00:45:59,351 - server.server - INFO - Round 6 metrics logged
+2025-11-11 00:45:59,351 - __main__ - INFO - Round 6 completed: global_loss=23.8240, global_accuracy=0.3451
+2025-11-11 00:45:59,351 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,352 - __main__ - INFO - Round 7/10
+2025-11-11 00:45:59,352 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,352 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,352 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,352 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,353 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,353 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6985
+2025-11-11 00:45:59,354 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6976
+2025-11-11 00:45:59,355 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6906
+2025-11-11 00:45:59,356 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,356 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,356 - server.server - INFO - Model evaluation: loss=22.1706, accuracy=0.3905
+2025-11-11 00:45:59,356 - server.server - INFO - Round 7 metrics logged
+2025-11-11 00:45:59,356 - __main__ - INFO - Round 7 completed: global_loss=22.1706, global_accuracy=0.3905
+2025-11-11 00:45:59,356 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,356 - __main__ - INFO - Round 8/10
+2025-11-11 00:45:59,357 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,357 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,357 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,357 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,358 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,359 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7185
+2025-11-11 00:45:59,359 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6938
+2025-11-11 00:45:59,361 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.6939
+2025-11-11 00:45:59,361 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,361 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,362 - server.server - INFO - Model evaluation: loss=20.4771, accuracy=0.4371
+2025-11-11 00:45:59,362 - server.server - INFO - Round 8 metrics logged
+2025-11-11 00:45:59,362 - __main__ - INFO - Round 8 completed: global_loss=20.4771, global_accuracy=0.4371
+2025-11-11 00:45:59,362 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,362 - __main__ - INFO - Round 9/10
+2025-11-11 00:45:59,363 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,363 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,363 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,363 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,364 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,365 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7053
+2025-11-11 00:45:59,366 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7054
+2025-11-11 00:45:59,366 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7268
+2025-11-11 00:45:59,367 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,367 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,368 - server.server - INFO - Model evaluation: loss=18.8071, accuracy=0.4830
+2025-11-11 00:45:59,368 - server.server - INFO - Round 9 metrics logged
+2025-11-11 00:45:59,368 - __main__ - INFO - Round 9 completed: global_loss=18.8071, global_accuracy=0.4830
+2025-11-11 00:45:59,369 - __main__ - INFO - 
+================================================================================
+2025-11-11 00:45:59,369 - __main__ - INFO - Round 10/10
+2025-11-11 00:45:59,369 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,369 - server.server - INFO - Broadcasting global model to clients
+2025-11-11 00:45:59,369 - clients.client - INFO - Client 0 starting local training: 1 epochs
+2025-11-11 00:45:59,370 - clients.client - INFO - Client 1 starting local training: 1 epochs
+2025-11-11 00:45:59,370 - clients.client - INFO - Client 2 starting local training: 1 epochs
+2025-11-11 00:45:59,371 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7011
+2025-11-11 00:45:59,371 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7002
+2025-11-11 00:45:59,372 - attack_simulator.simulator - INFO - Client update analyzed: leakage_score=0.7095
+2025-11-11 00:45:59,372 - server.server - INFO - Aggregating 3 client updates
+2025-11-11 00:45:59,372 - server.server - INFO - Global model updated
+2025-11-11 00:45:59,372 - server.server - INFO - Model evaluation: loss=17.4768, accuracy=0.5196
+2025-11-11 00:45:59,372 - server.server - INFO - Round 10 metrics logged
+2025-11-11 00:45:59,373 - __main__ - INFO - Round 10 completed: global_loss=17.4768, global_accuracy=0.5196
+2025-11-11 00:45:59,373 - __main__ - INFO - 
+Finalizing training...
+2025-11-11 00:45:59,696 - server.server - INFO - Metrics saved to ./out_with_attack
+2025-11-11 00:45:59,697 - server.server - INFO - Model saved to ./out_with_attack\model_final.pkl
+2025-11-11 00:45:59,697 - server.server - INFO - Training finalized
+2025-11-11 00:45:59,697 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,698 - __main__ - INFO - Federated Learning Simulation Completed
+2025-11-11 00:45:59,698 - __main__ - INFO - ================================================================================
+2025-11-11 00:45:59,698 - __main__ - INFO - Results saved to: ./out_with_attack
